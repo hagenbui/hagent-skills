@@ -1,12 +1,18 @@
 {
   "name": "hagent-skills",
   "owner": { "name": "Hagen Bui" },
-  "metadata": { "description": "Hagen's Claude plugins: the design system process, store listing packs and image tools." },
+  "metadata": { "description": "Hagen's Claude plugins: the design system process, APK prototypes, store listing packs and image tools." },
   "plugins": [
     {
       "name": "design-hagent",
       "source": { "source": "url", "url": "https://github.com/hagenbui/design-hagent.git" },
       "description": "Process skill for Hagen's mobile design system in Figma: the base file, the Tier 2 Template and the app files built on it, including a read-only UX and accessibility review.",
+      "category": "design"
+    },
+    {
+      "name": "hagent-built",
+      "source": { "source": "url", "url": "https://github.com/hagenbui/hagent-built.git" },
+      "description": "Turn a flow of app screens into an Android APK prototype to feel on a real phone: transitions, haptics, sounds, press states and Lottie animations. Needs Node and the Android SDK build tools.",
       "category": "design"
     },
     {
